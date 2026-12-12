@@ -1,0 +1,25 @@
+{
+  "name": "royal-crash-single",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"node --watch server/local.js\" \"vite --host 0.0.0.0\"",
+    "build": "vite build",
+    "start": "node server/local.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "bcryptjs": "^2.4.3",
+    "concurrently": "^9.1.2",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^0.468.0",
+    "pg": "^8.13.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.0.5",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {}
+}
